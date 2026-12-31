@@ -38,6 +38,7 @@ Your friends, a stranger in voice chat, a character in a cutscene: LudoCap AI li
 | **In a crowd** | Follow one speaker, write voices from different sides in rows of their own, or favour the person in front of you. |
 | **Listen to one program** | Pick the game and leave out music, videos or Discord. |
 | **Your look** | Font, size, colours, place, one to ten rows, and separate settings for each game. |
+| **Easy to read** | The newest sentence is large and bright, older ones fade. Rows get smaller when many people talk, the box gets darker on bright scenes, and a line with your name glows. |
 | **Read it again** | Everything said in the session is kept in a searchable list. With one key the last sentences come back on screen. |
 | **Learn English** | Word notebook with review cards, difficult words of the session, Turkish shown a little later if you want to guess first. |
 | **Subtitles for videos** | Pick a recording and get a `.srt` file next to it, or let it do this for every new clip. |
@@ -107,6 +108,7 @@ Arkadaşınız, sesli sohbetteki bir yabancı, ara sahnedeki bir karakter: LudoC
 | **Kalabalıkta** | Bir kişiye kilitlenir, farklı yönlerden gelen sesleri ayrı satırlara yazar ya da önünüzdekini öne çıkarır. |
 | **Yalnız bir programı dinler** | Oyunu seçin; müzik, video ya da Discord yazılmasın. |
 | **Görünüm size göre** | Yazı tipi, boyu, renkler, konum, bir ile on arası satır ve her oyuna ayrı ayar. |
+| **Kolay okunur** | En yeni cümle büyük ve parlak durur, eskiler söner. Çok kişi konuşunca satırlar küçülür, parlak sahnede kutu koyulaşır, adınız geçen satır parlar. |
 | **Kaçırdığınızı okuyun** | Oturumda söylenen her şey aranabilir bir listede durur. Tek tuşla son cümleler ekrana geri gelir. |
 | **İngilizce öğrenin** | Tekrar kartlı kelime defteri, oturumun zor kelimeleri, önce tahmin etmek isteyenler için sonradan gelen Türkçe. |
 | **Videoya altyazı** | Bir kayıt seçin, yanına `.srt` dosyası yazılsın; isterseniz her yeni klip için kendiliğinden yapar. |
