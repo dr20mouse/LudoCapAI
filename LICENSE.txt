@@ -1,0 +1,24 @@
+LudoCap AI
+Copyright (c) 2026 dr20mouse. Tüm hakları saklıdır. / All rights reserved.
+
+TÜRKÇE
+
+1. Programı ücretsiz indirebilir, istediğiniz kadar bilgisayarınıza kurabilir ve kullanabilirsiniz.
+2. Yazılı izin olmadan programı ya da bir parçasını kopyalayıp dağıtamaz, satamaz, kiralayamaz, değiştiremez, başka bir ad altında
+   sunamaz ve başka bir programın içine koyamazsınız. Başkasına vermek için resmî indirme sayfasının bağlantısını paylaşın.
+3. Kanunun ya da aşağıdaki açık kaynak lisanslarının izin verdiği durumlar dışında programı kaynak koda geri çeviremezsiniz.
+4. Program açık kaynak değildir. İçindeki açık kaynak parçalar kendi lisanslarıyla gelir; bu metin onların verdiği hakları
+   kısıtlamaz. Liste ve metinler NOTICE.txt dosyasındadır. pystray (LGPL) "lgpl" klasöründe kaynak olarak durur, değiştirilebilir.
+5. Altyazı ve çeviri otomatik üretilir, yanlış olabilir. Program olduğu gibi sunulur, hiçbir garanti verilmez. Kanunun izin verdiği
+   ölçüde, kullanımından doğan zararlardan yapımcı sorumlu tutulamaz.
+
+ENGLISH
+
+1. You may download the program free of charge, and install and use it on as many of your computers as you like.
+2. Without written permission you may not redistribute, sell, rent or modify the program or any part of it, offer it under another
+   name, or put it into another program. To give it to somebody else, share the link to the official download page.
+3. You may not reverse engineer the program, except where the law or the open source licences below allow it.
+4. The program is not open source. The open source parts in it come under their own licences, and nothing here limits the rights
+   they give. NOTICE.txt has the list and the texts. pystray (LGPL) lies in the folder "lgpl" as source and can be replaced.
+5. Captions and translations are made automatically and can be wrong. The program is provided as is, without warranty of any kind.
+   As far as the law allows, the author is not liable for damage that comes from its use.
